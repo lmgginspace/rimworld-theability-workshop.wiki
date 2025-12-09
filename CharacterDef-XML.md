@@ -45,4 +45,40 @@
     <td>String</td>
     <td>May be needed for some characters.</td>
   </tr>
+  <tr>
+    <th><code>&lt;title&gt;</code></th>
+    <td>A short string designing the character's job, role, etc. It is the string that shows under the name in the colonist bar.</td>
+    <td>String</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th><code>&lt;age&gt;</code></th>
+    <td>The age of the character in years. A decimal number may be used to be more exact if needed.</td>
+    <td>Float</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th><code>&lt;sex&gt;</code></th>
+    <td>The sex of the character. The valid values are the same as defined in the game: None, Male, and Female.</td>
+    <td>Enum</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th><code>&lt;headTypeDef&gt;</code></th>
+    <td>The head shape of the character. Usual values are of the following pattern: (Male/Female)_(Average/Narrow)(Normal/Pointy/Wide). Custom ones may be used if you specify the def name.</td>
+    <td>Def reference</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th><code>&lt;bodyTypeDef&gt;</code></th>
+    <td>The body shape of the character. The five usual values are Thin, Male, Female, Fat and Hulk. Custom ones may be used if you specify the def name.</td>
+    <td>Def reference</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th><code>&lt;skinColor&gt;</code></th>
+    <td>The skin color of the character, specified as a RGB vector. This allows to make characters with exotic skin colors. When the character is created in the game, the skin color gene with the closest color will be added to the endogenes.</td>
+    <td>Color</td>
+    <td>The format is a trio of byte values, such as <code>(255, 223, 191)</code></td>
+  </tr>
 </table>
