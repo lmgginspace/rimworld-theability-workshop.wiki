@@ -81,4 +81,22 @@
     <td>Color</td>
     <td>The format is a trio of byte values, such as <code>(255, 223, 191)</code></td>
   </tr>
+  <tr>
+    <th><code>&lt;hairs&gt;</code></th>
+    <td>
+      The valid hair styles the character may have. The list is checked for the first valid entry to apply as hair style and color. More information about defining conditional entries according to the mods that are loaded in the next section.<br />
+Example:<pre><code>&lt;hairs&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;defname&gt;freemanodz&lt;/defname&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;color&gt;(95, 63, 39)&lt;/color&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;onlyIfModLoaded&gt;odz.male.hairstyles&lt;/onlyIfModLoaded&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;defname&gt;Bravo&lt;/defname&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;color&gt;(95, 63, 39)&lt;/color&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&lt;/hairs&gt;</code></pre></td>
+    <td>List of hair items</td>
+    <td></td>
+  </tr>
 </table>
