@@ -128,4 +128,59 @@ Example:<pre><code>&lt;beards&gt;
     <td>Object</td>
     <td>The weight is actually used to determine how much energy is it needed to project the character, but if no weight is specified, a default weight based on the character's body type will be used instead.</td>
   </tr>
+  <tr>
+    <th><code>&lt;abilities&gt;</code></th>
+    <td>What abilities the character should have.</td>
+    <td>List of def references</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th><code>&lt;skills&gt;</code></th>
+    <td>What skills the character should have. The way this tag works can be easily described by the example:<br />
+<pre><code>&lt;skills&gt;
+&nbsp;&nbsp;&lt;li&gt; &lt;def&gt;Shooting&lt;/def&gt;     &lt;level&gt;12&lt;/level&gt; &lt;passion&gt;Minor&lt;/passion&gt;&lt;/li&gt;
+&nbsp;&nbsp;&lt;li&gt; &lt;def&gt;Melee&lt;/def&gt;        &lt;level&gt;16&lt;/level&gt; &lt;passion&gt;Major&lt;/passion&gt;&lt;/li&gt;
+&nbsp;&nbsp;&lt;li&gt; &lt;def&gt;Construction&lt;/def&gt; &lt;level&gt;8&lt;/level&gt;  &lt;/li&gt;
+&nbsp;&nbsp;...
+&lt;/skills&gt;</code></pre></td>
+    <td>List of def references</td>
+    <td>The skills that are not defined in the XML, will just appear with random values upon the character's creation.</td>
+  </tr>
+  <tr>
+    <th><code>&lt;abilities&gt;</code></th>
+    <td>What abilities the character should have.</td>
+    <td>List of def references</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th><code>&lt;hediffs&gt;</code></th>
+    <td>What hediffs the character should have upon creation:<br />
+<pre><code>&lt;hediffs&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;def&gt;GutWorms&lt;/def&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;bodyPartDef&gt;Stomach&lt;/bodyPartDef&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;severity&gt;0.25lt;/severity&gt;
+&nbsp;&nbsp;&lt;/li&gt;
+&lt;/hediffs&gt;</code></pre></td>
+    <td>List of def references</td>
+    <td>The skills that are not defined in the XML, will just appear with random values upon the character's creation.</td>
+  </tr>
+  <tr>
+    <th><code>&lt;childBackStories&gt;</code><br /><code>&lt;adultBackStories&gt;</code></th>
+    <td>What backstories should the character have. Each one is a list, and if they have more than one element, a random one will be chosen.</td>
+    <td>List of def references</td>
+    <td>If no item is defined in one of the lists, a default RimWorld backstory will be assigned to the character upon creation.</td>
+  </tr>
+  <tr>
+    <th><code>&lt;traits&gt;</code></th>
+    <td>...</td>
+    <td>List of objects</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th><code>&lt;favoriteColor&gt;</code></th>
+    <td>The favorite color of the character, specified as a RGB vector. It is used, albeit very few, in the Ideology expansion. The closest game color will be chosen upon creation.</td>
+    <td>Color</td>
+    <td>The format is a trio of byte values, such as <code>(255, 223, 191)</code></td>
+  </tr>
 </table>
