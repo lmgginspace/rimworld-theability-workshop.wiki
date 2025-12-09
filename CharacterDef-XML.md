@@ -97,6 +97,35 @@ Example:<pre><code>&lt;hairs&gt;
 &nbsp;&nbsp;&lt;li&gt;
 &lt;/hairs&gt;</code></pre></td>
     <td>List of hair items</td>
-    <td></td>
+    <td>If no hair is found to be valid, the character will result bald when created.</td>
+  </tr>
+  <tr>
+    <th><code>&lt;beards&gt;</code></th>
+    <td>
+      The valid beard styles the character may have. The list is checked for the first valid entry to apply as beard style. More information about defining conditional entries according to the mods that are loaded in the next section.<br />
+Example:<pre><code>&lt;beards&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;defname&gt;HT_Warden&lt;/defname&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;onlyIfModLoaded&gt;botchjob.hthair&lt;/onlyIfModLoaded&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;defname&gt;Full&lt;/defname&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&lt;/beards&gt;</code></pre></td>
+    <td>List of hair items</td>
+    <td>If no beard is found to be valid, the character will just have no facial hair when created.</td>
+  </tr>
+  <tr>
+    <th><code>&lt;profile&gt;</code></th>
+    <td>A simple, lightweight set of data about the character. Not strictly needed (save for the weight), but it adds to the ambience. It is shown in the <i>exoversal</i> tab or the <i>characterpedia</i>. It is simple enough to be described through the following sample:<br />
+<pre><code>&lt;profile&gt;
+&nbsp;&nbsp;&lt;height&gt;1.85&lt;/height&gt; &lt;!-- In meters --&gt;
+&nbsp;&nbsp;&lt;weight&gt;77.1&lt;/weight&gt; &lt;!-- In kilograms --&gt;
+&nbsp;&nbsp;&lt;hairColor&gt;Blond&lt;/hairColor&gt;
+&nbsp;&nbsp;&lt;eyesColor&gt;Blue&lt;/eyesColor&gt;
+&nbsp;&nbsp;&lt;originalHomeland&gt;California, contemporary USA&lt;/originalHomeland&gt;
+&lt;/profile&gt;</code></pre></td>
+    <td>Object</td>
+    <td>The weight is actually used to determine how much energy is it needed to project the character, but if no weight is specified, a default weight based on the character's body type will be used instead.</td>
   </tr>
 </table>
