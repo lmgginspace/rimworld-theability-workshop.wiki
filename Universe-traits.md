@@ -1,3 +1,9 @@
+The universes that hold characters have certain characteristics called universe traits. These help classify the worlds based on the general tone, and have a participation in the universe's identifier.
+
+The mod comes with a set of universe traits already defined, intended to be a standard. It is recommended to add at least one to help perform searches based on the player's favorite topic. New ones can be defined if necessary just by going to the XML file where the archetypes are defined and copying one as template (they are easy to understand).
+
+When creating a home universe for a group of characters, it is a good idea to add at least one of these general-purpose traits. The list is as follows:
+
 <table>
   <tr>
     <th>Label</th>
