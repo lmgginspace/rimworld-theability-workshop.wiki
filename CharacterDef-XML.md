@@ -10,7 +10,7 @@
   <tr>
     <th><code>&lt;portraitPath&gt;</code></th>
     <td>A path to an image showing the character in the profile window (exoversal tab / characterpedia). Ideal resolution: 256×384.</td>
-    <td>Resource path</td>
+    <td>Resource path.</td>
     <td>Cosmetic only.</td>
   </tr>
 
@@ -18,7 +18,7 @@
   <tr>
     <th><code>&lt;universe&gt;</code></th>
     <td>The universe the character comes from.</td>
-    <td>Def reference</td>
+    <td>Def reference.</td>
     <td><b>Required</b> for this framework.</td>
   </tr>
 
@@ -35,15 +35,15 @@
 &lt;/archetypes&gt;</code></pre>
       </details>
     </td>
-    <td>List of def references</td>
+    <td>List of def references.</td>
     <td>Recommended for intended use.</td>
   </tr>
 
   <!-- displayName -->
   <tr>
     <th><code>&lt;displayName&gt;</code></th>
-    <td>The character’s displayed name.</td>
-    <td>String</td>
+    <td>The character’s name when displayed by this mod.</td>
+    <td>String.</td>
     <td>Defaults to RimWorld’s NameTriple if omitted.</td>
   </tr>
 
@@ -54,24 +54,24 @@
       <code>&lt;nickName&gt;</code><br />
       <code>&lt;lastName&gt;</code>
     </th>
-    <td>The three usual parts of a NameTriple.</td>
-    <td>Strings</td>
+    <td>The three usual parts of a pawn's name in RimWorld, using the NameTriple class.</td>
+    <td>String.</td>
     <td></td>
   </tr>
 
   <!-- singleName -->
   <tr>
     <th><code>&lt;singleName&gt;</code></th>
-    <td>If present, the character uses NameSingle instead of NameTriple. Other name fields are ignored.</td>
-    <td>String</td>
+    <td>If present, the character will use the NameSingle class instead of NameTriple. Previous name fields are ignored, then.</td>
+    <td>String.</td>
     <td>Useful for characters with mononyms.</td>
   </tr>
 
   <!-- title -->
   <tr>
     <th><code>&lt;title&gt;</code></th>
-    <td>A short string describing job/role. Shown in the colonist bar.</td>
-    <td>String</td>
+    <td>A short string describing job/role. It is the text shown in the colonist bar under the name.</td>
+    <td>String.</td>
     <td></td>
   </tr>
 
@@ -79,7 +79,7 @@
   <tr>
     <th><code>&lt;age&gt;</code></th>
     <td>Character age in years (decimals allowed).</td>
-    <td>Float</td>
+    <td>Float.</td>
     <td></td>
   </tr>
 
@@ -87,15 +87,15 @@
   <tr>
     <th><code>&lt;sex&gt;</code></th>
     <td>Character sex: None, Male, or Female.</td>
-    <td>Enum</td>
+    <td>Enum.</td>
     <td></td>
   </tr>
 
   <!-- headTypeDef -->
   <tr>
     <th><code>&lt;headTypeDef&gt;</code></th>
-    <td>Head shape. Usual patterns: Male/Female + Average/Narrow + Normal/Pointy/Wide. Custom defs allowed.</td>
-    <td>Def reference</td>
+    <td>Head shape. The usual pattern is: (Male/Female)_(Average/Narrow)(Normal/Pointy/Wide). Custom defs allowed.</td>
+    <td>Def reference.</td>
     <td></td>
   </tr>
 
@@ -103,15 +103,15 @@
   <tr>
     <th><code>&lt;bodyTypeDef&gt;</code></th>
     <td>Body shape. Usual values: Thin, Male, Female, Fat, Hulk. Custom defs allowed.</td>
-    <td>Def reference</td>
+    <td>Def reference.</td>
     <td></td>
   </tr>
 
   <!-- skinColor -->
   <tr>
     <th><code>&lt;skinColor&gt;</code></th>
-    <td>Skin color as an RGB vector. Closest matching gene is assigned in-game.</td>
-    <td>Color</td>
+    <td>Skin color as an RGB vector. The closest matching skin color gene will be assigned in-game during creation.</td>
+    <td>Color.</td>
     <td>Format: <code>(R, G, B)</code> — e.g. <code>(255, 223, 191)</code></td>
   </tr>
 
@@ -135,8 +135,8 @@
 &lt;/hairs&gt;</code></pre>
       </details>
     </td>
-    <td>List of hair items</td>
-    <td>If none valid → character becomes bald.</td>
+    <td>List of items.</td>
+    <td>If none valid → character shows up bald.</td>
   </tr>
 
   <!-- beards -->
@@ -157,7 +157,7 @@
 &lt;/beards&gt;</code></pre>
       </details>
     </td>
-    <td>List of beard items</td>
+    <td>List of items</td>
     <td>No valid beard → no facial hair.</td>
   </tr>
 
@@ -177,15 +177,15 @@
 &lt;/profile&gt;</code></pre>
       </details>
     </td>
-    <td>Object</td>
-    <td>Weight affects projection cost; defaults by body type if absent.</td>
+    <td>Object.</td>
+    <td>Weight actually affects projection cost, but gets a default value by body type if absent.</td>
   </tr>
 
   <!-- abilities -->
   <tr>
     <th><code>&lt;abilities&gt;</code></th>
     <td>Abilities the character should have.</td>
-    <td>List of def references</td>
+    <td>List of def references.</td>
     <td></td>
   </tr>
 
@@ -203,8 +203,8 @@
 &lt;/skills&gt;</code></pre>
       </details>
     </td>
-    <td>List of skill objects</td>
-    <td>Undefined skills get random values.</td>
+    <td>List of items.</td>
+    <td>Undefined skills will get random values.</td>
   </tr>
 
   <!-- hediffs -->
@@ -223,7 +223,7 @@
 &lt;/hediffs&gt;</code></pre>
       </details>
     </td>
-    <td>List of def references</td>
+    <td>List of items.</td>
     <td>Applied on creation.</td>
   </tr>
 
@@ -234,8 +234,8 @@
       <code>&lt;adultBackStories&gt;</code>
     </th>
     <td>Backstories the character may have. Randomly chosen if multiple.</td>
-    <td>List of def references</td>
-    <td>Defaults to RimWorld stories if none defined.</td>
+    <td>List of def references.</td>
+    <td>Defaults to a random RimWorld stories if none defined.</td>
   </tr>
 
   <!-- traits -->
@@ -249,8 +249,8 @@
   <!-- favoriteColor -->
   <tr>
     <th><code>&lt;favoriteColor&gt;</code></th>
-    <td>The character’s favorite color as an RGB vector. Used by Ideology.</td>
-    <td>Color</td>
+    <td>The character’s favorite color as an RGB vector. Used by Ideology, albeit by a pretty unknown feature.</td>
+    <td>Color.</td>
     <td>Format: <code>(R, G, B)</code> — e.g. <code>(255, 223, 191)</code></td>
   </tr>
 
