@@ -1,4 +1,4 @@
-<table style="table-layout: fixed; width: 100%;">
+<table>
   <tr>
     <th>Tag</th>
     <th>Description</th>
@@ -83,7 +83,7 @@
   </tr>
   <tr>
     <th><code>&lt;hairs&gt;</code></th>
-    <td>
+    <td style="width: 80px;">
       The valid hair styles the character may have. The list is checked for the first valid entry to apply as hair style and color. More information about defining conditional entries according to the mods that are loaded in the next section.<br />
 Example:<pre><code>&lt;hairs&gt;
 &nbsp;&nbsp;&lt;li&gt;
@@ -101,7 +101,7 @@ Example:<pre><code>&lt;hairs&gt;
   </tr>
   <tr>
     <th><code>&lt;beards&gt;</code></th>
-    <td>
+    <td style="width: 80px;">
       The valid beard styles the character may have. The list is checked for the first valid entry to apply as beard style. More information about defining conditional entries according to the mods that are loaded in the next section.<br />
 Example:<pre><code>&lt;beards&gt;
 &nbsp;&nbsp;&lt;li&gt;
@@ -117,7 +117,7 @@ Example:<pre><code>&lt;beards&gt;
   </tr>
   <tr>
     <th><code>&lt;profile&gt;</code></th>
-    <td>A simple, lightweight set of data about the character. Not strictly needed (save for the weight), but it adds to the ambience. It is shown in the <i>exoversal</i> tab or the <i>characterpedia</i>. It is simple enough to be described through the following sample:<br />
+    <td style="width: 80px;">A simple, lightweight set of data about the character. Not strictly needed (save for the weight), but it adds to the ambience. It is shown in the <i>exoversal</i> tab or the <i>characterpedia</i>. It is simple enough to be described through the following sample:<br />
 <pre><code>&lt;profile&gt;
 &nbsp;&nbsp;&lt;height&gt;1.85&lt;/height&gt; &lt;!-- In meters --&gt;
 &nbsp;&nbsp;&lt;weight&gt;77.1&lt;/weight&gt; &lt;!-- In kilograms --&gt;
@@ -136,7 +136,7 @@ Example:<pre><code>&lt;beards&gt;
   </tr>
   <tr>
     <th><code>&lt;skills&gt;</code></th>
-    <td>What skills the character should have. The way this tag works can be easily described by the example:<br />
+    <td style="width: 80px;">What skills the character should have. The way this tag works can be easily described by the example:<br />
 <pre><code>&lt;skills&gt;
 &nbsp;&nbsp;&lt;li&gt; &lt;def&gt;Shooting&lt;/def&gt;     &lt;level&gt;12&lt;/level&gt; &lt;passion&gt;Minor&lt;/passion&gt;&lt;/li&gt;
 &nbsp;&nbsp;&lt;li&gt; &lt;def&gt;Melee&lt;/def&gt;        &lt;level&gt;16&lt;/level&gt; &lt;passion&gt;Major&lt;/passion&gt;&lt;/li&gt;
@@ -154,7 +154,7 @@ Example:<pre><code>&lt;beards&gt;
   </tr>
   <tr>
     <th><code>&lt;hediffs&gt;</code></th>
-    <td>What hediffs the character should have upon creation:<br />
+    <td style="width: 80px;">What hediffs the character should have upon creation:<br />
 <pre><code>&lt;hediffs&gt;
 &nbsp;&nbsp;&lt;li&gt;
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;def&gt;GutWorms&lt;/def&gt;
@@ -179,7 +179,7 @@ Example:<pre><code>&lt;beards&gt;
   </tr>
   <tr>
     <th><code>&lt;favoriteColor&gt;</code></th>
-    <td>The character's favorite color, specified as an RGB vector. It is used in the Ideology expansion, despite being a pretty obscure feature. The closest game color will be chosen when it is created.</td>
+    <td style="width: 80px;">The character's favorite color, specified as an RGB vector. It is used in the Ideology expansion, despite being a pretty obscure feature. The closest game color will be chosen when it is created.</td>
     <td>Color</td>
     <td>The format is a combination of three byte values, such as: <code>(255, 223, 191)</code></td>
   </tr>
