@@ -179,8 +179,8 @@ Example:<pre><code>&lt;beards&gt;
   </tr>
   <tr>
     <th><code>&lt;favoriteColor&gt;</code></th>
-    <td>The favorite color of the character, specified as a RGB vector. It is used, albeit very few, in the Ideology expansion. The closest game color will be chosen upon creation.</td>
+    <td>The character's favorite color, specified as an RGB vector. It is used in the Ideology expansion, despite being a pretty obscure feature. The closest game color will be chosen when it is created.</td>
     <td>Color</td>
-    <td>The format is a trio of byte values, such as <code>(255, 223, 191)</code></td>
+    <td>The format is a combination of three byte values, such as: <code>(255, 223, 191)</code></td>
   </tr>
 </table>
