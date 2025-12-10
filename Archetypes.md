@@ -1,8 +1,8 @@
-Archetypes are additional characteristics a character may have, and these actually have an impact during a RimWorld run. These represent typical traits any fictional character has, and most of them add multiplicative factors or offsets to in-game stats.
+There are some extra characteristics that a character can have, called archetypes, and they actually have an impact during a RimWorld run. These archetypes represent typical traits any fictional character has, and most of them add multiplicative factors or offsets to in-game stats.
 
-It is advised when creating a character to add at least one archetype, as it spices things up during runs. A maximum of four is advisable to not make thins too unbalanced though.
+When you are creating a character, it is a good idea to add at least one archetype, because it makes things a little bit more interesting during runs. I would also say four should be the max to keep things from getting too imbalanced.
 
-The mod comes with a set of archetypes already defined. It is advisable to use only these, as they are meant to be sort of a standard, but new ones may be defined in a pinch too.
+The mod comes with a set of archetypes already defined. It is recommended to use these exclusively since they are intended to be a standard, but new ones can be defined if absolutely necessary just by going to the XML file where the archetypes are defined and copying one as template (they are easy to understand).
 
 The list is as follows:
 
