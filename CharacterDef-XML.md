@@ -1,4 +1,4 @@
-<table>
+<table style="table-layout: fixed; width: 100%;">
   <tr>
     <th>Tag</th>
     <th>Description</th>
