@@ -27,7 +27,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
     <th>Soft science fiction</th>
     <td>
       <p><em>A universe where science is flexible, dramatic, and occasionally allergic to peer review. Faster-than-light drives, energy fields, and plot-powered solutions are standard operating procedure.</em></p>
-      <p>This refers to settings that use science more loosely than the previous one, focusing on spectacle, drama, and imaginative technology.</p>
+      <p>This refers to settings that use science more loosely than the previous one, even if it is still important. More focus is given on spectacle, drama, and imaginative technology.</p>
       <p>Examples: Star Trek, Doctor Who, Mass Effect.</p>
     </td>
     <td><code>LMGG_UniverseTrait_SoftScienceFiction</code></td>
@@ -82,7 +82,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
     <th>Low fantasy</th>
     <td>
       <p><em>A grounded medieval world where magic is rare, subtle, or widely distrusted. Its inhabitants instinctively hide bread everywhere "in case the sorcerers return."</em></p>
-      <p>This refers to realistic or gritty fantasy worlds with much less hidden, or unreliable supernatural elements.</p>
+      <p>This refers to realistic or gritty fantasy worlds in which magic is more hidden, or the supernatural forces are more unreliable.</p>
       <p>Examples: Game of Thrones, The First Law.</p>
     </td>
     <td><code>LMGG_UniverseTrait_LowFantasy</code></td>
@@ -104,7 +104,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
     <th>Mythic world</th>
     <td>
       <p><em>A universe shaped by gods, legendary beasts, and ancient prophecies. Its travelers treat supernatural catastrophes as routine weather events.</em></p>
-      <p>This refers to settings based on myth, divine intervention, and legendary cosmology. Everything Greek or Roman probably is here.</p>
+      <p>This refers to settings based on myth, divine intervention, and legendary cosmology. Every Greek or Roman-styled fantasy world is probably here.</p>
       <p>Examples: Greek mythology tales, Percy Jackson, God of War.</p>
     </td>
     <td><code>LMGG_UniverseTrait_MythicWorld</code></td>
@@ -126,7 +126,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
     <th>Steampunk</th>
     <td>
       <p><em>A Victorian-inspired world powered by steam engines, brass machinery, and impractically stylish goggles. Expect sudden urges to "improve" any machine within reach.</em></p>
-      <p>This refers to retro-futuristic tech centered around steam and clockwork aesthetics.</p>
+      <p>This refers to worlds focused on retro-futuristic tech driven by steam and clockwork aesthetics.</p>
       <p>Examples: Dishonored, The Golden Compass, SteamWorld.</p>
     </td>
     <td><code>LMGG_UniverseTrait_Steampunk</code></td>
@@ -181,7 +181,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
     <th>Wild west frontier</th>
     <td>
       <p><em>A dusty, rugged universe of pioneers, outlaws, saloons, and improvised justice. The people there talk slow, shoot fast, and never trust snake oil.</em></p>
-      <p>This refers to frontier-era western settings filled with lawlessness and survival.</p>
+      <p>This refers to frontier-era western settings filled with lawlessness, survival and epic duels.</p>
       <p>Examples: Red Dead Redemption, The Good the Bad and the Ugly, Westworld.</p>
     </td>
     <td><code>LMGG_UniverseTrait_WildWest</code></td>
@@ -203,7 +203,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
     <th>Modern horror world</th>
     <td>
       <p><em>A reality where masked killers always know where you are, and cabins in the woods are statistically fatal. Its people refuse to sleep near windows or shrubbery.</em></p>
-      <p>This refers to contemporary slasher-style horror settings.</p>
+      <p>This refers to contemporary slasher-style horror settings. Psychological horror over supernatural one.</p>
       <p>Examples: Friday the 13th, Halloween, Scream.</p>
     </td>
     <td><code>LMGG_UniverseTrait_SlasherHorrorWorld</code></td>
@@ -214,7 +214,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
     <th>Haunted modern world</th>
     <td>
       <p><em>A present-day setting plagued by ghosts, cursed places, and paranormal nonsense. A very well-known fact there is that every creaking sound is a warning.</em></p>
-      <p>This refers to ghost-focused supernatural modern horror.</p>
+      <p>This refers to ghost-focused supernatural modern horror. Supernatural horror over psychological one.</p>
       <p>Examples: The Conjuring, The Ring, Insidious.</p>
     </td>
     <td><code>LMGG_UniverseTrait_HauntedModernWorld</code></td>
@@ -302,7 +302,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
     <th>Classic Earth world</th>
     <td>
       <p><em>A grounded universe with realistic, classic technology reminiscent of those of the well-known 80s and 90s. Its people are usually calm and composed, not tainted by old Earth cultural staples like the Internet or social media.</em></p>
-      <p>This refers to retro-modern Earth-like settings with pre-digital-culture vibes.</p>
+      <p>This refers to retro-modern Earth-like settings with pre-digital-culture vibes. Real-world settings based on the 20th century and the very early 2000s fit here.</p>
       <p>Examples: X-Files, Die Hard, Friends.</p>
     </td>
     <td><code>LMGG_UniverseTrait_ClassicEarthWorld</code></td>
@@ -313,7 +313,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
     <th>Globalized world</th>
     <td>
       <p><em>A sleek, semi-advanced society experiencing a boom of self-driving cars, smart homes, and slightly intrusive AI assistants. The lack of something known as "smartphone" can drive someone from here nuts on arrival.</em></p>
-      <p>This refers to worlds based on actual 2015-2025, or even near-future real Earth.</p>
+      <p>This refers to worlds based on actual 2015-2025, or even near-future real life Earth.</p>
       <p>Examples: Black Mirror.</p>
     </td>
     <td><code>LMGG_UniverseTrait_GlobalizedWorld</code></td>
