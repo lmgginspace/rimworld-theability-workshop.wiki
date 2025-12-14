@@ -15,7 +15,10 @@ The list is as follows:
 
   <!-- SOLDIER -->
   <tr>
-    <td><p><strong>Soldier</strong></p>![soldier](path/to/soldier.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Soldier.png" />
+      <strong>Soldier</strong>
+    </td>
     <td>
       <p><em>Trained and disciplined, this person thrives under fire and never hesitates to pull the trigger.</em></p>
       <p>Characters defined by formal military training, discipline, and combat readiness.</p>
@@ -38,7 +41,10 @@ The list is as follows:
 
   <!-- BRAWLER -->
   <tr>
-    <td><p><strong>Brawler</strong></p>![brawler](path/to/brawler.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Brawler.png" />
+      <strong>Brawler</strong>
+    </td>
     <td>
       <p><em>Quick to anger and quicker with the fists, this person believes most problems can be solved up close.</em></p>
       <p>Melee bruisers who rely on physical strength and instinct.</p>
@@ -61,7 +67,10 @@ The list is as follows:
 
   <!-- THUG -->
   <tr>
-    <td><p><strong>Thug</strong></p>![thug](path/to/thug.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Thug.png" />
+      <strong>Thug</strong>
+    </td>
     <td>
       <p><em>A rough enforcer who uses fear and brute strength to get an advantage over the weaker.</em></p>
       <p>Intimidating, coercive, physically dominant characters.</p>
@@ -82,7 +91,10 @@ The list is as follows:
 
   <!-- SMUG -->
   <tr>
-    <td><p><strong>Smug</strong></p>![smug](path/to/smug.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Smug.png" />
+      <strong>Smug</strong>
+    </td>
     <td>
       <p><em>Overconfident and proud, this person often underestimate others — and overestimate themselves.</em></p>
       <p>Arrogant, self-important personalities who radiate superiority.</p>
@@ -102,7 +114,10 @@ The list is as follows:
 
   <!-- BASTARD -->
   <tr>
-    <td><p><strong>Bastard</strong></p>![bastard](path/to/bastard.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Bastard.png" />
+      <strong>Bastard</strong>
+    </td>
     <td>
       <p><em>Cruel by nature, this person finds pleasure in the suffering or failure of others.</em></p>
       <p>Actually evil individuals who delight in cruelty or sabotage.</p>
@@ -122,7 +137,10 @@ The list is as follows:
 
   <!-- SUAVE -->
   <tr>
-    <td><p><strong>Suave</strong></p>![suave](path/to/suave.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Suave.png" />
+      <strong>Suave</strong>
+    </td>
     <td>
       <p><em>Charming, calm, and hard to rattle. This person can surely talk the way through almost anything.</em></p>
       <p>Persuasive, smooth-talking charmers.</p>
@@ -143,7 +161,10 @@ The list is as follows:
 
   <!-- BIKER -->
   <tr>
-    <td><p><strong>Biker</strong></p>![biker](path/to/biker.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Biker.png" />
+      <strong>Biker</strong>
+    </td>
     <td>
       <p><em>A rebel of the roads, living for a bike, leather and a tasty, spirituous drink on the hand.</em></p>
       <p>Rebellious drifters with a rough edge.</p>
@@ -165,7 +186,10 @@ The list is as follows:
 
   <!-- LONE WOLF -->
   <tr>
-    <td><p><strong>Lone Wolf</strong></p>![lonewolf](path/to/lonewolf.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/LoneWolf.png" />
+      <strong>Lone wolf</strong>
+    </td>
     <td>
       <p><em>A rugged survivalist, self-sufficient, precise and quick to act. Team work is not meant for this person.</em></p>
       <p>Independent, solitary, and often silent characters.</p>
@@ -187,7 +211,10 @@ The list is as follows:
 
   <!-- BARBARIAN -->
   <tr>
-    <td><p><strong>Barbarian</strong></p>![barbarian](path/to/barbarian.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Barbarian.png" />
+      <strong>Barbarian</strong>
+    </td>
     <td>
       <p><em>Fierce and primal, valuing strength and instinct over intellect or refinement.</em></p>
       <p>Just those wild, brutal warriors with a primitive background.</p>
@@ -215,7 +242,10 @@ The list is as follows:
 
   <!-- VIGILANTE -->
   <tr>
-    <td><p><strong>Vigilante</strong></p>![vigilante](path/to/vigilante.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Vigilante.png" />
+      <strong>Vigilante</strong>
+    </td>
     <td>
       <p><em>Obsessed with justice on their own terms, this person acts when others hesitate.</em></p>
       <p>Justice-driven lone enforcers, often portrayed by super-heroes.</p>
@@ -233,7 +263,10 @@ The list is as follows:
 
   <!-- NERD -->
   <tr>
-    <td><p><strong>Nerd</strong></p>![nerd](path/to/nerd.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Nerd.png" />
+      <strong>Nerd</strong>
+    </td>
     <td>
       <p><em>Intelligent, awkward, and endlessly curious about how things work.</em></p>
       <p>The usual knowledge-driven, socially awkward thinkers.</p>
@@ -256,7 +289,10 @@ The list is as follows:
 
   <!-- TECH GEEK -->
   <tr>
-    <td><p><strong>Tech Geek</strong></p>![techgeek](path/to/techgeek.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/TechGeek.png" />
+      <strong>Tech geek</strong>
+    </td>
     <td>
       <p><em>A sixth sense of the inner working of computers and programs is imprinted in this person.</em></p>
       <p>Tech-savvy hackers and coders.</p>
@@ -278,7 +314,10 @@ The list is as follows:
 
   <!-- TINKERER -->
   <tr>
-    <td><p><strong>Tinkerer</strong></p>![tinkerer](path/to/tinkerer.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Tinkerer.png" />
+      <strong>Tinkerer</strong>
+    </td>
     <td>
       <p><em>Loves to take machines apart just to see how they tick — and sometimes even puts them back together.</em></p>
       <p>Mechanical hobbyists and inventors that can make marvels in minutes.</p>
@@ -298,7 +337,10 @@ The list is as follows:
 
   <!-- DIMWIT -->
   <tr>
-    <td><p><strong>Dimwit</strong></p>![dimwit](path/to/dimwit.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Dimwit.png" />
+      <strong>Dimwit</strong>
+    </td>
     <td>
       <p><em>Slow to understand the world around, but steady and reliable in simple tasks.</em></p>
       <p>Simple but dependable characters that are often portrayed as "stupid" for comical reasons.</p>
@@ -319,7 +361,10 @@ The list is as follows:
 
   <!-- ACTION HERO -->
   <tr>
-    <td><p><strong>Action Hero</strong></p>![actionhero](path/to/actionhero.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/ActionHero.png" />
+      <strong>Action hero</strong>
+    </td>
     <td>
       <p><em>Daring and dramatic, this person charges into danger with style and impossible confidence.</em></p>
       <p>Hyper-competent cinematic heroes.</p>
@@ -333,7 +378,10 @@ The list is as follows:
 
   <!-- TREACHEROUS -->
   <tr>
-    <td><p><strong>Treacherous</strong></p>![treacherous](path/to/treacherous.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Treacherous.png" />
+      <strong>Treacherous</strong>
+    </td>
     <td>
       <p><em>Untrustworthy and opportunistic, always ready to betray if a benefit can be obtained.</em></p>
       <p>Schemers and backstabbers, both in the good or evil side.</p>
@@ -347,7 +395,10 @@ The list is as follows:
 
   <!-- LUCKAHOLIC -->
   <tr>
-    <td><p><strong>Luckaholic</strong></p>![luckaholic](path/to/luckaholic.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Luckaholic.png" />
+      <strong>Luckaholic</strong>
+    </td>
     <td>
       <p><em>Misfortune seems to miss this person just by inches, and no one knows why.</em></p>
       <p>Characters with improbable supernatural luck, often because of comical reasons.</p>
@@ -364,7 +415,10 @@ The list is as follows:
 
   <!-- ATHLETE -->
   <tr>
-    <td><p><strong>Athlete</strong></p>![athlete](path/to/athlete.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Athlete.png" />
+      <strong>Athlete</strong>
+    </td>
     <td>
       <p><em>Competitive and disciplined, this person loves to push the body to its limits.</em></p>
       <p>Characters that are usually portrayed as always training to the limit, and often physically big and strong.</p>
@@ -378,7 +432,10 @@ The list is as follows:
 
   <!-- BOOKWORM -->
   <tr>
-    <td><p><strong>Bookworm</strong></p>![bookworm](path/to/bookworm.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Bookworm.png" />
+      <strong>Bookworm</strong>
+    </td>
     <td>
       <p><em>Prefers the quiet company of books to the noise of people, always chasing knowledge.</em></p>
       <p>Those that are often portrayed relying on books.</p>
@@ -392,7 +449,10 @@ The list is as follows:
 
   <!-- EXPLORER -->
   <tr>
-    <td><p><strong>Explorer</strong></p>![explorer](path/to/explorer.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Explorer.png" />
+      <strong>Explorer</strong>
+    </td>
     <td>
       <p><em>Adventurous and restless, this person is always drawn to the unknown and unmapped.</em></p>
       <p>Those whose main motivation is discovering new things, or going where nobody has been before.</p>
@@ -406,7 +466,10 @@ The list is as follows:
 
   <!-- MOUNTAINEER -->
   <tr>
-    <td><p><strong>Mountaineer</strong></p>![mountaineer](path/to/mountaineer.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Mountaineer.png" />
+      <strong>Mountaineer</strong>
+    </td>
     <td>
       <p><em>Tough and enduring, comfortable where the air is thin and the climb never ends.</em></p>
       <p>The stereotype of hardy climbers and rugged alpinists or hikers.</p>
@@ -423,7 +486,10 @@ The list is as follows:
 
   <!-- GUARDIAN -->
   <tr>
-    <td><p><strong>Guardian</strong></p>![guardian](path/to/guardian.png)</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Guardian.png" />
+      <strong>Guardian</strong>
+    </td>
     <td>
       <p><em>Protective and steadfast, this person would rather take a hit than see a loved one or a friend hurt.</em></p>
       <p>Those characters who usually have a little brother or sister and are always obsessed with protection.</p>
