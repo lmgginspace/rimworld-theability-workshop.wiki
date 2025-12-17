@@ -15,9 +15,10 @@ Once you have discovered a character, you can materialize it into your colony's 
 * Select the _**parachronic tracking system**_.
 * In the building’s command bar, select _"Start character projection"_. You will be prompted to select a colonist to make the request.
   * Alternatively, you can select a colonist, right-click the _**tracking system**_, and order the projection through the usual float menu.
-<img width="570" height="180" alt="" src="https://github.com/user-attachments/assets/bfe73319-7a3f-4f86-b543-1c693890472d" />
+<img width="570" height="180" alt="" src="https://github.com/user-attachments/assets/347e6845-754e-450b-b2fb-4a6409b70b13" />
 
 * Select the desired character in the character browser window.
+<img width="410" height="540" alt="" src="https://github.com/user-attachments/assets/ee6cdbc1-3353-42ea-8d86-0ce24a03da7c" />
 
 * Click _"Start search"_ to begin.
 
@@ -25,6 +26,8 @@ Once you have discovered a character, you can materialize it into your colony's 
 Upon selecting a character in the browser window, the order is sent to the _**parachronic computer array**_. The process takes a bit of time, as the computer must pinpoint the multidimensional coordinates, but unlike character searches, this process is much, mush shorter.
 
 Then, the signal is sent to a _**projection platform**_. If there are multiple _**platforms**_ in your colony, the one that is closest to the _**parachronic tracking system**_ is chosen to perform the operation.
+
+<img width="481" height="288" alt="" src="https://github.com/user-attachments/assets/2c77404c-fc56-42ad-84b2-c546641fe02c" />
 
 ## Energy
 Any projection requires a big amount of energy, and it can only come from connected _**pulse batteries**_.
