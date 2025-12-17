@@ -20,7 +20,7 @@ Once you have discovered a character, you can materialize it into your colony's 
 * Select the desired character in the character browser window.
 <img width="410" height="540" alt="" src="https://github.com/user-attachments/assets/ee6cdbc1-3353-42ea-8d86-0ce24a03da7c" />
 
-* Click _"Start search"_ to begin.
+* Click _"Select"_ to begin.
 
 ## About the projection process
 Upon selecting a character in the browser window, the order is sent to the _**parachronic computer array**_. The process takes a bit of time, as the computer must pinpoint the multidimensional coordinates, but unlike character searches, this process is much, mush shorter.
