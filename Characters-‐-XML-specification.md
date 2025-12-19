@@ -242,7 +242,7 @@
   <tr>
     <th><code>&lt;traits&gt;</code></th>
     <td>
-      The RimWolrd traits the character has.
+      The RimWorld traits the character has.
       <details>
         <summary>Example</summary>
         <pre><code>&lt;traits&gt;
@@ -253,10 +253,10 @@
     &lt;defName&gt;VTE_Brave&lt;/defName&gt;
     &lt;onlyIfModLoaded&gt;vanillaexpanded.vanillatraitsexpanded&lt;/onlyIfModLoaded&gt;
   &lt;/li&gt;
-&lt;/hediffs&gt;</code></pre>
+&lt;/traits&gt;</code></pre>
       </details>
     </td>
-    <td>List of objects</td>
+    <td>List of objects.</td>
     <td></td>
   </tr>
 
@@ -266,6 +266,51 @@
     <td>The character’s favorite color as an RGB vector. Used by Ideology, albeit by a pretty unknown feature.</td>
     <td>Color.</td>
     <td>Format: <code>(R, G, B)</code> — e.g. <code>(255, 223, 191)</code></td>
+  </tr>
+
+  <!-- realtions -->
+  <tr>
+    <th><code>&lt;relations&gt;</code></th>
+    <td>
+      The relation this character has with another character. These will be added if both characters are added to the world.
+      <details>
+        <summary>Example</summary>
+        <pre><code>&lt;relations&gt;
+  &lt;li&gt;
+    &lt;characterDefName&gt;LMGG_Character_AlbertWesker&lt;/characterDefName&gt;
+    &lt;relationDefName&gt;LMGG_PawnRelation_OldEnemy&lt;/relationDefName&gt;
+  &lt;/li&gt;
+&lt;/relations&gt;</code></pre>
+      </details>
+    </td>
+    <td>List of objects.</td>
+    <td></td>
+  </tr>
+
+  <!-- forcedApparel -->
+  <tr>
+    <th><code>&lt;forcedApparel &gt;</code></th>
+    <td>
+      The apparel this character will spawn with.
+      <details>
+        <summary>Example</summary>
+        <pre><code>&lt;forcedApparel&gt;
+  &lt;li&gt;
+    &lt;defName&gt;Apparel_BasicShirt&lt;/defName&gt;
+    &lt;quality&gt;Good&lt;/quality&gt;
+    &lt;stuffDefs&gt;&lt;li&gt;Cloth&lt;/li&gt;&lt;/stuffDefs&gt;
+    &lt;desiredColor&gt;(191, 183, 183)&lt;/desiredColor&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;defName&gt;Apparel_FlakPants&lt;/defName&gt;
+    &lt;quality&gt;Good&lt;/quality&gt;
+    &lt;desiredColor&gt;(111, 111, 111)&lt;/desiredColor&gt;
+  &lt;/li&gt;
+&lt;/forcedApparel&gt;</code></pre>
+      </details>
+    </td>
+    <td>List of objects.</td>
+    <td>The stuffDefs field is a list. If more than one stuff is defined, a random one will be chosen. It has no effect on non-stuffable items.</td>
   </tr>
 
 </table>
