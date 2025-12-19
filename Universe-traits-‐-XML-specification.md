@@ -39,3 +39,11 @@
   </tr>
 
 </table>
+
+## About traits and categories
+
+The framework can work with universes that have no traits defined, but it is strongly recommended to include as many relevant traits as possible.
+
+Traits are used by the system to generate universe identifiers. When two or more universes share traits (except those categorized as “Other”), their identifiers will be similar. This allows the system to group related universes and characters together, making them appear closer to each other when browsing the character-pedia or other in-game dialogs.
+
+If no traits are assigned, the universe identifier will be completely random, and this organizational benefit is lost.
