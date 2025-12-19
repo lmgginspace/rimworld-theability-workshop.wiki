@@ -241,7 +241,21 @@
   <!-- traits -->
   <tr>
     <th><code>&lt;traits&gt;</code></th>
-    <td>Character traits.</td>
+    <td>
+      The RimWolrd traits the character has.
+      <details>
+        <summary>Example</summary>
+        <pre><code>&lt;traits&gt;
+  &lt;li&gt;
+    &lt;defName&gt;Kind&lt;/defName&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;defName&gt;VTE_Brave&lt;/defName&gt;
+    &lt;onlyIfModLoaded&gt;vanillaexpanded.vanillatraitsexpanded&lt;/onlyIfModLoaded&gt;
+  &lt;/li&gt;
+&lt;/hediffs&gt;</code></pre>
+      </details>
+    </td>
     <td>List of objects</td>
     <td></td>
   </tr>
