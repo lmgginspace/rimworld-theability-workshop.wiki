@@ -20,8 +20,10 @@
       <details>
         <summary>Example</summary>
         <pre><code>&lt;description&gt;
-  A late-20th-century bio-terror universe in which a secret corporation has developed
-  viruses and biological weapons that mutate life and trigger global outbreaks.
+  A late-20th-century bio-terror universe in which
+  a secret corporation has developed viruses and
+  biological weapons that mutate life and trigger
+  global outbreaks.
 &lt;/description&gt;</code></pre>
       </details>
     </td>
