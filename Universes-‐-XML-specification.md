@@ -20,8 +20,8 @@
       <details>
         <summary>Example</summary>
         <pre><code>&lt;description&gt;
-A late-20th-century bio-terror universe in which a secret corporation has developed
-viruses and biological weapons that mutate life and trigger global outbreaks.
+  A late-20th-century bio-terror universe in which a secret corporation has developed
+  viruses and biological weapons that mutate life and trigger global outbreaks.
 &lt;/description&gt;</code></pre>
       </details>
     </td>
@@ -36,7 +36,7 @@ viruses and biological weapons that mutate life and trigger global outbreaks.
       <details>
         <summary>Example</summary>
         <pre><code>&lt;sourceMaterial&gt;
-Resident Evil franchise (1996–2025), Capcom.
+  Resident Evil franchise (1996–2025), Capcom.
 &lt;/sourceMaterial&gt;</code></pre>
       </details>
     </td>
@@ -90,7 +90,9 @@ Resident Evil franchise (1996–2025), Capcom.
       <details>
         <summary>Example</summary>
         <pre><code>&lt;divergenceDescription&gt;
-Very close to real Earth, except for the presence of bio-hazards, mutant creatures, and corporations with advanced viral technology.
+  Very close to real Earth, except for the presence
+  of bio-hazards, mutant creatures, and corporations
+  with advanced viral technology.
 &lt;/divergenceDescription&gt;</code></pre>
       </details>
     </td>
