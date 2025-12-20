@@ -23,13 +23,13 @@ Once you have discovered a character, you can materialize it into your colony's 
 * Click _"Select"_ to begin.
 
 ## About the projection process
-Upon selecting a character in the browser window, the order is sent to the _**parachronic computer array**_. The process takes a bit of time, as the computer must pinpoint the multidimensional coordinates, but unlike character searches, this process is much, mush shorter.
+Upon selecting a character in the browser window, the order is sent to the _**parachronic computer array**_. The process takes a bit of time, as the computer must pinpoint the multidimensional coordinates, but unlike character searches, this process is much, much shorter.
 
-Then, the signal is sent to a _**projection platform**_. If there are multiple _**platforms**_ in your colony, the one that is closest to the _**parachronic tracking system**_ is chosen to perform the operation.
+The signal is then sent to a _**projection platform**_. If there are multiple _**platforms**_ in your colony, the one that is closest to the _**parachronic tracking system**_ you used before is chosen to perform the operation.
 
 <img width="481" height="288" alt="" src="https://github.com/user-attachments/assets/2c77404c-fc56-42ad-84b2-c546641fe02c" />
 
 ## Energy
 Any projection requires a big amount of energy, and it can only come from connected _**pulse batteries**_.
 
-By default, you need to use 150 Wd per kilogram of matter projected. So the character's weight has a role in the amount of energy required to bring it to your colony.
+By default, you need to use 150 Wd per kilogram of matter projected. This mass to energy ratio can be changed in the mod settings window if desired. This means that the character's weight has a role in the amount of energy required to bring it to your colony.
