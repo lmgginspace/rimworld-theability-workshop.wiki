@@ -1,3 +1,16 @@
+This is the list of tags a character definition (<code>LmggInSpace.TheAbility.CharacterDef</code>) can have. Most of them are optional: see [[Characters ‐ Creating]] for easy ways to get a complete definition.
+
+## About conditional entries
+
+Many tags are lists of entries that can depend on other mods. Every entry of those lists accepts two extra tags:
+
+* <code>&lt;onlyIfModLoaded&gt;</code>: the entry is only used if the mod with that package id is loaded.
+* <code>&lt;onlyIfModNotLoaded&gt;</code>: the entry is only used if that mod is **not** loaded. Useful to give an alternative.
+
+For tags that are plain references to defs (archetypes, backstories, abilities, the base xenotype...), use RimWorld's <code>MayRequire</code> attribute instead. See [[Character packs ‐ Creating]] for examples.
+
+## Tags
+
 <table width="1100">
   <tr>
     <th width="160">Tag</th>
@@ -6,12 +19,31 @@
     <th width="240">Notes</th>
   </tr>
 
+  <!-- defName -->
+  <tr>
+    <th><code>&lt;defName&gt;</code></th>
+    <td>The mandatory, unique def identifier for the game. It is also used to compute the character identifier, so it should not change once published.</td>
+    <td>String.</td>
+    <td>Prefixing it with your pack name is recommended.</td>
+  </tr>
+
+  <!-- label / description -->
+  <tr>
+    <th>
+      <code>&lt;label&gt;</code><br />
+      <code>&lt;description&gt;</code>
+    </th>
+    <td>The character's full name and a short description, shown in the character card and tooltips.</td>
+    <td>String.</td>
+    <td></td>
+  </tr>
+
   <!-- portraitPath -->
   <tr>
     <th><code>&lt;portraitPath&gt;</code></th>
     <td>A path to an image showing the character in the profile window (exoversal tab / characterpedia). Ideal resolution: 256×384.</td>
     <td>Resource path.</td>
-    <td>Cosmetic only.</td>
+    <td>Cosmetic only. Without it, the card shows a render of the character. A wrong path shows the error texture.</td>
   </tr>
 
   <!-- universe -->
@@ -211,7 +243,16 @@
   <tr>
     <th><code>&lt;hediffs&gt;</code></th>
     <td>
-      Hediffs the character begins with.
+      Hediffs the character begins with. Each entry can have:
+      <ul>
+        <li><code>&lt;def&gt;</code>: the hediff.</li>
+        <li><code>&lt;bodyPartDef&gt;</code>: the body part, if the hediff needs one.</li>
+        <li><code>&lt;bodyPartIndex&gt;</code>: which of the parts of that kind (0 is the first one in the body). Distinguishes left and right, or each finger.</li>
+        <li><code>&lt;woundAnchorTag&gt;</code>: an alternative to the index, such as <code>LeftLeg</code> or <code>RightShoulder</code>. It is also checked in the parent parts, so a foot can be marked with <code>LeftLeg</code>.</li>
+        <li><code>&lt;severity&gt;</code>: severity, or level for leveled hediffs such as psylinks.</li>
+        <li><code>&lt;permanent&gt;</code>: <code>true</code> for injuries that must be scars.</li>
+        <li><code>&lt;painCategory&gt;</code>: for scars: Painless, LowPain, MediumPain or HighPain.</li>
+      </ul>
       <details>
         <summary>Example</summary>
         <pre><code>&lt;hediffs&gt;
@@ -220,11 +261,24 @@
     &lt;bodyPartDef&gt;Stomach&lt;/bodyPartDef&gt;
     &lt;severity&gt;0.25&lt;/severity&gt;
   &lt;/li&gt;
+  &lt;li&gt;
+    &lt;def&gt;MissingBodyPart&lt;/def&gt;
+    &lt;bodyPartDef&gt;Foot&lt;/bodyPartDef&gt;
+    &lt;woundAnchorTag&gt;LeftLeg&lt;/woundAnchorTag&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;def&gt;Gunshot&lt;/def&gt;
+    &lt;bodyPartDef&gt;Shoulder&lt;/bodyPartDef&gt;
+    &lt;bodyPartIndex&gt;1&lt;/bodyPartIndex&gt;
+    &lt;severity&gt;6&lt;/severity&gt;
+    &lt;permanent&gt;true&lt;/permanent&gt;
+    &lt;painCategory&gt;LowPain&lt;/painCategory&gt;
+  &lt;/li&gt;
 &lt;/hediffs&gt;</code></pre>
       </details>
     </td>
     <td>List of items.</td>
-    <td>Applied on creation.</td>
+    <td>Applied on creation. Do not add "The Ability" here (see [[The Ability]]).</td>
   </tr>
 
   <!-- backstories -->
@@ -272,7 +326,7 @@
   <tr>
     <th><code>&lt;relations&gt;</code></th>
     <td>
-      The relation this character has with another character. These will be added if both characters are added to the world.
+      The relation this character has with another character. It is added when both characters exist in the game (in a map, a caravan or the world), and declaring it in one of the two characters is enough.
       <details>
         <summary>Example</summary>
         <pre><code>&lt;relations&gt;
@@ -311,6 +365,86 @@
     </td>
     <td>List of objects.</td>
     <td>The stuffDefs field is a list. If more than one stuff is defined, a random one will be chosen. It has no effect on non-stuffable items.</td>
+  </tr>
+
+  <!-- forcedWeapon -->
+  <tr>
+    <th><code>&lt;forcedWeapon&gt;</code></th>
+    <td>
+      The weapon this character will spawn with. The first valid entry is used.
+      <details>
+        <summary>Example</summary>
+        <pre><code>&lt;forcedWeapon&gt;
+  &lt;li&gt;
+    &lt;defName&gt;MeleeWeapon_Axe&lt;/defName&gt;
+    &lt;quality&gt;Good&lt;/quality&gt;
+    &lt;stuffDefs&gt;&lt;li&gt;Steel&lt;/li&gt;&lt;/stuffDefs&gt;
+    &lt;onlyIfModLoaded&gt;ludeon.rimworld.royalty&lt;/onlyIfModLoaded&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;defName&gt;MeleeWeapon_BreachAxe&lt;/defName&gt;
+    &lt;quality&gt;Good&lt;/quality&gt;
+  &lt;/li&gt;
+&lt;/forcedWeapon&gt;</code></pre>
+      </details>
+    </td>
+    <td>List of objects.</td>
+    <td>No valid entry → the character keeps the weapon it was generated with.</td>
+  </tr>
+
+  <!-- extraInventory -->
+  <tr>
+    <th><code>&lt;extraInventory&gt;</code></th>
+    <td>
+      Items the character carries in the inventory. Every valid entry is added.
+      <details>
+        <summary>Example</summary>
+        <pre><code>&lt;extraInventory&gt;
+  &lt;li&gt;
+    &lt;defName&gt;MeleeWeapon_Knife&lt;/defName&gt;
+    &lt;stuffDefs&gt;&lt;li&gt;Silver&lt;/li&gt;&lt;/stuffDefs&gt;
+  &lt;/li&gt;
+&lt;/extraInventory&gt;</code></pre>
+      </details>
+    </td>
+    <td>List of objects.</td>
+    <td>Same fields as <code>&lt;forcedWeapon&gt;</code>.</td>
+  </tr>
+
+  <!-- baseXenotype -->
+  <tr>
+    <th><code>&lt;baseXenotype&gt;</code></th>
+    <td>
+      The character's xenotype (Biotech).
+      <details>
+        <summary>Example</summary>
+        <pre><code>&lt;baseXenotype MayRequire="Ludeon.RimWorld.Biotech"&gt;Sanguophage&lt;/baseXenotype&gt;</code></pre>
+      </details>
+    </td>
+    <td>Def reference.</td>
+    <td>Needs <code>MayRequire</code>, since xenotypes (<code>Baseliner</code> included) come from Biotech.</td>
+  </tr>
+
+  <!-- xenogenes / endogenes -->
+  <tr>
+    <th>
+      <code>&lt;xenogenes&gt;</code><br />
+      <code>&lt;endogenes&gt;</code>
+    </th>
+    <td>
+      Extra genes added on top of the base xenotype (Biotech). Skin and hair color genes are chosen automatically from the character's colors.
+      <details>
+        <summary>Example</summary>
+        <pre><code>&lt;xenogenes&gt;
+  &lt;li&gt;
+    &lt;defName&gt;Aggression_HyperAggressive&lt;/defName&gt;
+    &lt;onlyIfModLoaded&gt;ludeon.rimworld.biotech&lt;/onlyIfModLoaded&gt;
+  &lt;/li&gt;
+&lt;/xenogenes&gt;</code></pre>
+      </details>
+    </td>
+    <td>List of objects.</td>
+    <td>Use <code>&lt;onlyIfModLoaded&gt;</code> with Biotech in every entry.</td>
   </tr>
 
 </table>
