@@ -1,8 +1,10 @@
-The universes that hold characters have certain characteristics called universe traits. These help classify the worlds based on the general tone, and have a participation in the universe's identifier.
+The universes that hold characters have certain characteristics called universe traits. These help classify the worlds based on their general tone, they can be used as criteria in universe searches (see [[Universes ‐ Searching]]), and some of them take part in the universe's identifier.
 
-The mod comes with a set of universe traits already defined, intended to be a standard. It is recommended to add at least one to help perform searches based on the player's favorite topic. New ones can be defined if necessary just by going to the XML file where the archetypes are defined and copying one as template (they are easy to understand).
+The mod comes with a set of universe traits already defined, intended to be a standard. All of them belong to the "Other" category: they describe genres and themes, so they do not affect identifiers. When creating a home universe for a group of characters, it is a good idea to add at least one of them, so players can find it when searching for their favorite topics.
 
-When creating a home universe for a group of characters, it is a good idea to add at least one of these general-purpose traits. The list is as follows:
+New traits can be defined if necessary, especially for the authors, companies and franchises behind your universes: these are the ones that group related universes together. See [[Universe traits ‐ XML specification]].
+
+The standard traits are the following:
 
 <table>
   <tr>
@@ -70,7 +72,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
   <tr>
     <th>High fantasy</th>
     <td>
-      <p><em>A land of abundant magic, mythical creatures, enchanted forests, and destiny-laden heroes. Many newcomers arrive expecting a tavern to ask for quests are disappointed when it fails to materialize.</em></p>
+      <p><em>A land of abundant magic, mythical creatures, enchanted forests, and destiny-laden heroes. Many newcomers arrive expecting a tavern to ask for quests, and are disappointed when it fails to materialize.</em></p>
       <p>This refers to worlds very rich in magic, legendary beings, and mythic adventures. Science is completely out of the equation.</p>
       <p>Examples: The Lord of the Rings, The Witcher, Dragon Age.</p>
     </td>
@@ -136,7 +138,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
   <tr>
     <th>Dieselpunk</th>
     <td>
-      <p><em>A gritty setting driven by roaring engines, heavy industry, and mid-20th-century aesthetics. If given enough scrap metal, its people will attempt to build a tank.</em></p>
+      <p><em>A gritty setting driven by roaring engines, heavy industry, and mid-20th-century aesthetics. If given enough scrap metal, their people will attempt to build a tank.</em></p>
       <p>This refers to alternate-history settings with diesel-era tech, pulp action, and industry.</p>
       <p>Examples: Iron Harvest, Sky Captain, Wolfenstein.</p>
     </td>
@@ -169,7 +171,7 @@ When creating a home universe for a group of characters, it is a good idea to ad
   <tr>
     <th>Pirate world</th>
     <td>
-      <p><em>An ocean-dominated world of ships, treasure, rum, and questionable cartography. You can expect occasional involuntary "arr" noises and a deep distrust of dry land.</em></p>
+      <p><em>An ocean-dominated world of ships, treasure, rum, and questionable cartography. You can expect occasional involuntary "arr" noises and a deep distrust of dry land from its inhabitants.</em></p>
       <p>This refers to seafaring adventure settings with piracy and maritime culture.</p>
       <p>Examples: One Piece, Pirates of the Caribbean, Treasure Island.</p>
     </td>
