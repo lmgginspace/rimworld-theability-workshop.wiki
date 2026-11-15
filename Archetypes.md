@@ -4,6 +4,18 @@ When you are creating a character, it is a good idea to add at least one archety
 
 The mod comes with a set of archetypes already defined. It is recommended to use these exclusively since they are intended to be a standard, but new ones can be defined if absolutely necessary just by going to the XML file where the archetypes are defined and copying one as template (they are easy to understand).
 
+## How archetypes combine
+
+Factors multiply a stat, and offsets are added to it. When a character has several archetypes, only the archetypes that change a given stat are taken into account for it:
+
+* If only one archetype changes a stat, its effect is applied in full.
+* If two archetypes change the same stat, their combined change is reduced to 75%.
+* If three or more archetypes change the same stat, their combined change is reduced to 50%.
+
+Factors and offsets are counted separately. For example, a character with _Barbarian_ (melee damage x1.2) and _Thug_ (melee damage x1.1) gets x1.32 combined, reduced to x1.24. The stat breakdown in the info window shows a line per stat naming the archetypes involved.
+
+Archetype effects work with stats from DLCs and other mods too: they only apply when the stat exists in the game.
+
 The list is as follows:
 
 <table>
@@ -28,14 +40,16 @@ The list is as follows:
       <strong>Factors:</strong><br />
       AimingDelayFactor: 0.8<br />
       MeleeDamageFactor: 1.1<br />
-      RangedCooldownFactor: 0.8<br /><br />
-      <strong>Offsets:</strong><br />
+      RangedCooldownFactor: 0.8<br />
+      <br /><strong>Offsets:</strong><br />
+      ArrestSuccessChance: 0.15<br />
       JoyFallRateFactor: 0.1<br />
       MoveSpeed: 0.15<br />
       PainShockThreshold: 0.1<br />
       ResearchSpeed: -0.1<br />
       ShootingAccuracyPawn: 5.0<br />
-      SocialImpact: -0.1
+      SocialImpact: -0.1<br />
+      VSE_RecruitRate (Vanilla Skills Expanded): 0.2
     </td>
   </tr>
 
@@ -53,11 +67,11 @@ The list is as follows:
     <td>
       <strong>Factors:</strong><br />
       MeleeCooldownFactor: 0.75<br />
-      MeleeDamageFactor: 1.25<br /><br />
-      <strong>Offsets:</strong><br />
+      MeleeDamageFactor: 1.25<br />
+      <br /><strong>Offsets:</strong><br />
       HuntingStealth: -0.1<br />
-      InjuryHealingFactor: 10.0<br />
-      MeleeDodgeChance: 0.15<br />
+      InjuryHealingFactor: 0.1<br />
+      MeleeDodgeChance: 15<br />
       PainShockThreshold: 0.125<br />
       ResearchSpeed: -0.1<br />
       ShootingAccuracyPawn: -5.0<br />
@@ -78,13 +92,13 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong><br />
-      MeleeDamageFactor: 1.10<br /><br />
-      <strong>Offsets:</strong><br />
-      ArrestSuccessChance: 12.0<br />
+      MeleeDamageFactor: 1.10<br />
+      <br /><strong>Offsets:</strong><br />
+      ArrestSuccessChance: 0.12<br />
       JoyFallRateFactor: 0.08<br />
-      MeleeArmorPenetration: 8.0<br />
-      PainShockThreshold: 0.05<br />
+      MeleeArmorPenetration: 0.08<br />
       NegotiationAbility: -0.2<br />
+      PainShockThreshold: 0.05<br />
       SocialImpact: 0.08
     </td>
   </tr>
@@ -102,13 +116,17 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong><br />
-      PositiveThoughtDurationFactor: 1.2<br />
-      WorkSpeedGlobal: 0.9<br /><br />
-      <strong>Offsets:</strong><br />
-      MentalBreakThreshold: 4.0<br />
-      PawnBeauty: 0.25<br />
+      ActivitySuppressionRate (Anomaly): 1.25<br />
+      VEF_PositiveThoughtDurationFactor (Vanilla Expanded Framework): 1.2<br />
+      WorkSpeedGlobal: 0.9<br />
+      <br /><strong>Offsets:</strong><br />
+      MentalBreakThreshold: 0.04<br />
       NegotiationAbility: 0.05<br />
-      SocialImpact: 0.1
+      PawnBeauty: 0.5<br />
+      PilotingAbility (Odyssey): 0.15<br />
+      SocialImpact: 0.1<br />
+      <br /><strong>Extra effects:</strong><br />
+      Mood bonus when all worn apparel is of good quality or better and with more than 90% of the hit points.
     </td>
   </tr>
 
@@ -125,13 +143,17 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong><br />
-      BondAnimalChanceFactor: 0.35<br /><br />
-      <strong>Offsets:</strong><br />
+      BondAnimalChanceFactor: 0.35<br />
+      CertaintyLossFactor (Ideology): 0.5<br />
+      SuppressionPower (Ideology): 1.5<br />
+      <br /><strong>Offsets:</strong><br />
       ArrestSuccessChance: 0.1<br />
       JoyFallRateFactor: -0.2<br />
       MedicalTendQuality: -0.35<br />
       NegotiationAbility: 0.2<br />
-      SocialImpact: 0.1
+      SocialImpact: 0.1<br />
+      <br /><strong>Extra effects:</strong><br />
+      Negative thoughts are amplified by a 20%.
     </td>
   </tr>
 
@@ -149,13 +171,15 @@ The list is as follows:
     <td>
       <strong>Factors:</strong><br />
       BondAnimalChanceFactor: 1.2<br />
-      DrugSellPriceImprovement: 1.2<br />
+      ConversionPower (Ideology): 1.25<br />
       TradePriceImprovement: 1.5<br />
-      PositiveThoughtDurationFactor: 1.12<br /><br />
-      <strong>Offsets:</strong><br />
+      VEF_PositiveThoughtDurationFactor (Vanilla Expanded Framework): 1.12<br />
+      <br /><strong>Offsets:</strong><br />
       ArrestSuccessChance: -0.15<br />
+      DrugSellPriceImprovement: 0.2<br />
       NegotiationAbility: 0.35<br />
-      SocialImpact: 0.25
+      SocialImpact: 0.25<br />
+      VSE_PeaceTalksChance (Vanilla Skills Expanded): 0.25
     </td>
   </tr>
 
@@ -172,15 +196,19 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong><br />
-      DrugSellPriceImprovement: 1.12<br />
       MeleeDamageFactor: 1.12<br />
-      MassCarryCapacity: 1.12<br /><br />
-      <strong>Offsets:</strong><br />
+      VEF_MassCarryCapacity (Vanilla Expanded Framework): 1.12<br />
+      <br /><strong>Offsets:</strong><br />
+      DrugSellPriceImprovement: 0.12<br />
+      NegotiationAbility: -0.15<br />
       PainShockThreshold: -0.1<br />
       RestFallRateFactor: -0.15<br />
-      NegotiationAbility: -0.15<br />
       ShootingAccuracyPawn: -5.0<br />
-      SocialImpact: 0.15
+      SocialImpact: 0.15<br />
+      SuppressionPower (Ideology): 0.1<br />
+      <br /><strong>Extra effects:</strong><br />
+      Wearing dark leather apparel gives a mood bonus.<br />
+      Positive mood bonus of alcohol is 50% more effective.
     </td>
   </tr>
 
@@ -197,15 +225,18 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong><br />
+      CertaintyLossFactor (Ideology): 0.25<br />
       FilthRate: 1.2<br />
       HuntingStealth: 1.25<br />
       JoyFallRateFactor: 0.75<br />
-      MassCarryCapacity: 1.12<br /><br />
-      <strong>Offsets:</strong><br />
+      VEF_MassCarryCapacity (Vanilla Expanded Framework): 1.12<br />
+      <br /><strong>Offsets:</strong><br />
       InjuryHealingFactor: 0.1<br />
       MoveSpeed: 0.2<br />
       NegotiationAbility: -0.20<br />
-      SocialImpact: -0.15
+      SocialImpact: -0.15<br />
+      <br /><strong>Extra effects:</strong><br />
+      Enables "Personal space" need.
     </td>
   </tr>
 
@@ -222,6 +253,7 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong><br />
+      ActivitySuppressionRate (Anomaly): 1.25<br />
       CarryingCapacity: 1.2<br />
       FilthRate: 2.0<br />
       InjuryHealingFactor: 1.35<br />
@@ -229,14 +261,18 @@ The list is as follows:
       MeatAmount: 1.2<br />
       MeleeArmorPenetration: 1.2<br />
       MeleeDamageFactor: 1.2<br />
+      RawNutritionFactor (Biotech): 1.5<br />
       ResearchSpeed: 0.2<br />
-      BodySizeMultiplier: 1.12<br /><br />
-      <strong>Offsets:</strong><br />
+      SlaveSuppressionFallRate (Ideology): 2.0<br />
+      SuppressionPower (Ideology): 1.5<br />
+      VEF_BodySize_Multiplier (Vanilla Expanded Framework): 1.12<br />
+      <br /><strong>Offsets:</strong><br />
+      ForagedNutritionPerDay: 0.25<br />
       MaxNutrition: 0.5<br />
-      MentalBreakThreshold: 5.0<br />
+      MentalBreakThreshold: 0.05<br />
       MinimumHandlingSkill: 5.0<br />
-      ShootingAccuracyPawn: -10.0<br />
-      PainShockThreshold: 0.25
+      PainShockThreshold: 0.25<br />
+      ShootingAccuracyPawn: -10.0
     </td>
   </tr>
 
@@ -253,10 +289,10 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong><br />
-      HuntingStealth: 1.5<br /><br />
-      <strong>Offsets:</strong><br />
+      HuntingStealth: 1.5<br />
+      <br /><strong>Offsets:</strong><br />
       ArrestSuccessChance: 0.2<br />
-      MeleeHitChance: 0.2<br />
+      MeleeHitChance: 20<br />
       RangedCooldownFactor: -0.2
     </td>
   </tr>
@@ -275,15 +311,17 @@ The list is as follows:
     <td>
       <strong>Factors:</strong><br />
       GlobalLearningFactor: 1.25<br />
+      LearningRateFactor (Biotech): 1.25<br />
       MeleeDamageFactor: 0.75<br />
       NegotiationAbility: 0.65<br />
-      ReadingSpeed: 1.8<br />
+      ReadingSpeed: 1.5<br />
       ResearchSpeed: 1.5<br />
-      SocialImpact: 0.65<br /><br />
-      <strong>Offsets:</strong><br />
-      MoveSpeed: -0.35<br />
+      SocialImpact: 0.65<br />
+      StudyEfficiency (Anomaly): 1.5<br />
+      <br /><strong>Offsets:</strong><br />
       HackingSpeed: 0.2<br />
-      ArtQuality: 10.0
+      MoveSpeed: -0.35<br />
+      VSE_ArtQuality (Vanilla Skills Expanded): 10.0
     </td>
   </tr>
 
@@ -302,12 +340,14 @@ The list is as follows:
       <strong>Factors:</strong><br />
       HackingSpeed: 2.0<br />
       HackingStealth: 2.0<br />
-      MiningSpeed: 0.75<br /><br />
-      <strong>Offsets:</strong><br />
+      MiningSpeed: 0.75<br />
+      <br /><strong>Offsets:</strong><br />
       ConstructionSpeed: 0.08<br />
-      JoyFallRateFactor: 0.15<br />
-      ResearchSpeed: 0.12<br />
       FixBrokenDownBuildingSuccessChance: 0.15<br />
+      JoyFallRateFactor: 0.15<br />
+      MechBandwidth (Biotech): 1<br />
+      MechControlGroups (Biotech): 1<br />
+      ResearchSpeed: 0.12<br />
       SocialImpact: -0.05
     </td>
   </tr>
@@ -325,13 +365,16 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong><br />
+      ButcheryMechanoidEfficiency: 1.25<br />
+      ButcheryMechanoidSpeed: 1.5<br />
       ConstructionSpeed: 1.25<br />
-      ComponentCraftingSpeed: 1.5<br />
-      WeaponCreationSpeed: 1.5<br /><br />
-      <strong>Offsets:</strong><br />
+      VSE_ComponentCraftingSpeed (Vanilla Skills Expanded): 1.5<br />
+      VSE_WeaponCreationSpeed (Vanilla Skills Expanded): 1.5<br />
+      <br /><strong>Offsets:</strong><br />
       ConstructSuccessChance: 0.35<br />
+      FixBrokenDownBuildingSuccessChance: 0.35<br />
       GeneralLaborSpeed: 0.2<br />
-      FixBrokenDownBuildingSuccessChance: 0.35
+      VSE_CraftingQuality (Vanilla Skills Expanded): 0.2
     </td>
   </tr>
 
@@ -350,12 +393,15 @@ The list is as follows:
       <strong>Factors:</strong><br />
       GlobalLearningFactor: 0.5<br />
       JoyFallRateFactor: 0.6<br />
-      PositiveThoughtDurationFactor: 1.5<br />
-      ResearchSpeed: 0.2<br /><br />
-      <strong>Offsets:</strong><br />
+      ResearchSpeed: 0.2<br />
+      SocialImpact: 0.65<br />
+      VEF_PositiveThoughtDurationFactor (Vanilla Expanded Framework): 1.5<br />
+      <br /><strong>Offsets:</strong><br />
+      FixBrokenDownBuildingSuccessChance: -0.35<br />
       PainShockThreshold: 0.35<br />
       PawnTrapSpringChance: -0.2<br />
-      FixBrokenDownBuildingSuccessChance: -0.35
+      <br /><strong>Extra effects:</strong><br />
+      Positive thoughts are amplified by a 20%.
     </td>
   </tr>
 
@@ -371,8 +417,13 @@ The list is as follows:
       <p>Examples: John McClane, Jack Slater, Ethan Hunt.</p>
     </td>
     <td>
-      <strong>Factors:</strong> None<br />
-      <strong>Offsets:</strong> None
+      <strong>Factors:</strong><br />
+      CrawlSpeed: 1.5<br />
+      MeleeCooldownFactor: 0.75<br />
+      RangedCooldownFactor: 0.75<br />
+      <br /><strong>Offsets:</strong><br />
+      MentalBreakThreshold: -0.2<br />
+      PainShockThreshold: 0.2
     </td>
   </tr>
 
@@ -406,10 +457,10 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong><br />
-      PawnTrapSpringChance: 0.1<br /><br />
-      <strong>Offsets:</strong><br />
-      MeleeDodgeChance: 0.35<br />
-      RangedDodgeChance: 0.35
+      PawnTrapSpringChance: 0.1<br />
+      <br /><strong>Offsets:</strong><br />
+      MeleeDodgeChance: 35<br />
+      VEF_RangedDodgeChance (Vanilla Expanded Framework): 0.35
     </td>
   </tr>
 
@@ -425,7 +476,11 @@ The list is as follows:
       <p>Examples: Rocky Balboa, Rock 'n Roll.</p>
     </td>
     <td>
-      <strong>Factors:</strong> None<br />
+      <strong>Factors:</strong><br />
+      CarryingCapacity: 1.2<br />
+      IncomingDamageFactor: 0.8<br />
+      LifespanFactor: 1.1<br />
+      StaggerDurationFactor: 0.65<br />
       <strong>Offsets:</strong> None
     </td>
   </tr>
@@ -442,7 +497,10 @@ The list is as follows:
       <p>Examples: Belle, Giles, Twilight Sparkle.</p>
     </td>
     <td>
-      <strong>Factors:</strong> None<br />
+      <strong>Factors:</strong><br />
+      LearningRateFactor (Biotech): 1.2<br />
+      ReadingSpeed: 1.65<br />
+      ResearchSpeed: 1.2<br />
       <strong>Offsets:</strong> None
     </td>
   </tr>
@@ -479,8 +537,9 @@ The list is as follows:
       <strong>Factors:</strong><br />
       MiningSpeed: 1.8<br />
       MiningYield: 1.5<br />
-      SmoothingSpeed: 1.25<br /><br />
-      <strong>Offsets:</strong> None
+      SmoothingSpeed: 1.25<br />
+      <br /><strong>Offsets:</strong><br />
+      VSE_RockChunkChance (Vanilla Skills Expanded): 0.25
     </td>
   </tr>
 
@@ -497,8 +556,113 @@ The list is as follows:
     </td>
     <td>
       <strong>Factors:</strong> None<br />
-      <strong>Offsets:</strong> None
+      <br /><strong>Offsets:</strong><br />
+      MedicalTendQuality: 0.1
     </td>
   </tr>
 
+  <!-- HORNY -->
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Horny.png" />
+      <strong>Horny</strong>
+    </td>
+    <td>
+      <p><em>This person's mind is often filled with lust. If presented the opportunity, will not reject some "action".</em></p>
+      <p>Characters whose libido is a running gag, always ready to flirt with anyone in sight.</p>
+      <p>Examples: Master Roshi, Johnny Bravo, Brock.</p>
+    </td>
+    <td>
+      <strong>Factors:</strong><br />
+      Fertility (Biotech): 1.5<br />
+      VEF_MTBLovinFactor (Vanilla Expanded Framework): 0.35<br />
+      <br /><strong>Offsets:</strong> None<br />
+      <br /><strong>Extra effects:</strong><br />
+      Will make romance attempts more often.
+    </td>
+  </tr>
+
+  <!-- SWAT -->
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/Swat.png" />
+      <strong>Swat</strong>
+    </td>
+    <td>
+      <p><em>An authority on firearms, this person knows how to use guns with maximum efficiency.</em></p>
+      <p>Tactical firearm specialists: police special forces, counter-terrorist operators and the like.</p>
+      <p>Examples: Leon S. Kennedy, Chris Redfield, Jill Valentine.</p>
+    </td>
+    <td>
+      <strong>Factors:</strong><br />
+      AimingDelayFactor: 0.65<br />
+      RangedCooldownFactor: 0.75<br />
+      VSE_WeaponCreationSpeed (Vanilla Skills Expanded): 1.35<br />
+      <br /><strong>Offsets:</strong><br />
+      ShootingAccuracyIndoorsDarkOffset (Ideology): 0.2<br />
+      ShootingAccuracyOutdoorsDarkOffset (Ideology): 0.2<br />
+      SuppressionPower (Ideology): 0.2
+    </td>
+  </tr>
+
+  <!-- DEMON SLAYER -->
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/DemonSlayer.png" />
+      <strong>Demon slayer</strong>
+    </td>
+    <td>
+      <p><em>The bane of anything supernatural and eldritch, an expert in killing demonic entities with maximum efficiency.</em></p>
+      <p>Hunters of the supernatural, specialized in fighting demons, ghosts and eldritch horrors.</p>
+      <p>Examples: Doom Slayer, Dante, Buffy Summers.</p>
+    </td>
+    <td>
+      <strong>Factors:</strong><br />
+      ActivitySuppressionRate (Anomaly): 1.35<br />
+      <br /><strong>Offsets:</strong> None<br />
+      <br /><strong>Extra effects:</strong><br />
+      Inflicts 50% more damage on entities.
+    </td>
+  </tr>
+
+  <!-- MUTANT SLAYER -->
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/MutantSlayer.png" />
+      <strong>Mutant slayer</strong>
+    </td>
+    <td>
+      <p><em>A person who stands against genetic aberrations, and an expert in exterminating them.</em></p>
+      <p>Characters who fight mutants, zombies and other genetic aberrations as a way of life.</p>
+      <p>Examples: Ellen Ripley, Joel Miller, Jill Valentine.</p>
+    </td>
+    <td>
+      <strong>Factors:</strong> None<br />
+      <strong>Offsets:</strong> None<br />
+      <br /><strong>Extra effects:</strong><br />
+      Inflicts 50% more damage on humans considered mutants, such as ghouls and shamblers.<br />
+      Inflicts 25% more damage on humans of a different xenotype than own one.
+    </td>
+  </tr>
+
+  <!-- DOMESTIC PRODIGY -->
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lmgginspace/rimworld-theability-workshop/main/ArchetypeIcons/DomesticProdigy.png" />
+      <strong>Domestic prodigy</strong>
+    </td>
+    <td>
+      <p><em>Someone who knows perfectly how to manage a home and a family.</em></p>
+      <p>Characters who shine at home: excellent cooks, impeccable housekeepers, great caretakers.</p>
+      <p>Examples: Alfred Pennyworth, Sanji, Marge Simpson.</p>
+    </td>
+    <td>
+      <strong>Factors:</strong><br />
+      ButcheryFleshSpeed: 1.35<br />
+      CleaningSpeed: 1.65<br />
+      CookSpeed: 1.50<br />
+      FoodPoisonChance: 0.95<br />
+      <strong>Offsets:</strong> None
+    </td>
+  </tr>
 </table>
